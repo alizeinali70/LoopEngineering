@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Folder Include="FileSystem\" />
+      <Folder Include="ProcessExecution\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\LoopEngineering.Core\LoopEngineering.Core.csproj" />
+    </ItemGroup>
+
+</Project>
