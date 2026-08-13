@@ -2,5 +2,5 @@
 
 public interface IChatModel
 {
-    Task<string> ChatAsync(string prompt);
+    Task<string> ChatAsync(string prompt, CancellationToken cancellationToken = default);
 }

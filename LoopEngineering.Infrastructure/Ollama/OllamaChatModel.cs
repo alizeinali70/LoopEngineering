@@ -13,7 +13,7 @@ public class OllamaChatModel : IChatModel
         _httpClient = httpClient;
     }
 
-    public async Task<string> ChatAsync(string prompt)
+    public async Task<string> ChatAsync(string prompt, CancellationToken cancellationToken = default)
     {
         var request= new OllamaChatRequest
         {
@@ -29,10 +29,10 @@ public class OllamaChatModel : IChatModel
                 ]
         };
         
-        var response = await _httpClient.PostAsJsonAsync("/api/chat", request);
+        var response = await _httpClient.PostAsJsonAsync("/api/chat", request, cancellationToken);
         
         response.EnsureSuccessStatusCode();
-        var result = await response.Content.ReadFromJsonAsync<OllamaChatResponse>();
+        var result = await response.Content.ReadFromJsonAsync<OllamaChatResponse>(cancellationToken: cancellationToken);
         
         return result?.Message?.Content ?? "";
     }

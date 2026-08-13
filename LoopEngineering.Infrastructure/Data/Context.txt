@@ -1,0 +1,307 @@
+Page 1 of 8
+_Entwicklerhandbuch - v2.17.0
+Dieses Entwicklerhandbuch bzw auch die Coding Guidelines sind nicht in Stein gemeisselt.
+Die folgenden Regelungen können jederzeit durch Vorschläge von jedem Teammitglied verbessert werden.
+Bei Änderungen an diesem Handbuch bedeutet es nicht, dass wir die ganze Codebasis unserer bisherigen Projekte ändern müssen.
+Diese Regelungen sollten für jede neue Zeile Code gelten.
+Pull Requests sollten nicht genehmigt und gemerged werden, wenn es nicht den "Richtlinien" enstpricht.
+Inhaltsverzeichnis / list of contents
+Warum brauchen wir ein Entwicklerhandbuch?
+Änderbarkeit
+Übertragbarkeit
+Codierrichtlinie
+Architekturrichtlinie(n)
+Securityrichtlinie
+Testrichtlinie
+Entwicklungsprozesse
+Basics OOP
+Abstraktion
+Kapselung
+Polymorphism
+Vererbung
+(SOLID-) Prinzipien
+Komposition der Vererbung vorziehen
+Programmieren Sie auf eine Schnittstelle, nicht auf eine
+Implementierung
+Lose Kopplung
+Hohe Kohäsion
+Open Close Prinzip (Kapseln Sie das, was variiert)
+Dependency Inversion Prinzip
+Gesetz von Demeter - Prinzip der Verschwiegenheit
+Single Responsibility Prinzip
+Entwurfsmuster
+Entwicklungsumgebung .NET
+Entwicklungsumgebung
+Lint
+Sprache und Frameworks
+OR-Mapper
+Dependency Injection Framework
+JSON Serializer
+Logging
+Unit Tests
+Schichten, Werkzeuge und Ebenen
+Entwicklungsumgebung Angular
+Entwicklungsumgebung
+Sprache und Frameworks
+Themes
+Plugins
+Änderungshistorie
+1.0.0
+Neu
+1.0.1
+GEÄNDERT
+Visual Studio 2019 16.9
+Resharper 2020.3.4
+TypeScript 3.9.X
+Angular 10.0.X
+1.1.0 06.08.2021
+Codingrichtlinie - v.1.0.4 GEÄNDERT
+1.2.0 10.08.2021
+Codingrichtlinie - v.1.0.4 GEÄNDERT
+Architekturrichtlinie Backend - v1.1.0 GEÄNDERT
+Namensmusterkatalog - v1.2.0 GEÄNDERT
+1.3.0 25.01.2022
+Architekturrichtlinie Backend - v1.2.0 GEÄNDERT
+1.4.0 04.03.2022
+Codingrichtlinie v.1.2.0 GEÄNDERT
+1.4.1 22.03.2022
+Namensmusterkatalog - v1.3.0 GEÄNDERT
+1.4.2 10.05.2022
+Namensmusterkatalog - v1.4.0 GEÄNDERT
+1.4.3 29.09.2022
+Namensmusterkatalog - v1.5.0 GEÄNDERT
+1.5.0 19.10.2022
+Securityrichtlinie - v1.1.0 GEÄNDERT
+1.6.0 22.11.2022
+Architekturrichtlinie Backend - v1.2.1 GEÄNDERT
+Namensmusterkatalog - v1.6.0 GEÄNDERT
+1.6.1 24.01.2023
+Entwicklungsumgebung Angular - Feste Versionen für
+Frameworks - v1.6.1 GEÄNDERT
+1.6.2
+Page 2 of 8
+1.6.2 26.01.2023
+Securityrichtlinie - v1.1.1 GEÄNDERT
+1.7.0 27.02.2023
+Namensmusterkatalog - v1.7.0 GEÄNDERT
+1.8.0 02.05.2023
+Namensmusterkatalog - v1.8.0 GEÄNDERT
+2.0.0 10.05.2023
+Codeversionierungsrichtlinie - v1.0.0 NEU
+CI / CD Richtlinie - v1.0.0 NEU
+Entwicklungsprozess -v1.0.0 NEU
+Releaseprozess - v1.0.0 NEU
+Supportprozess - v1.0.0 NEU
+2.1.0 26.06.2023
+Namensmusterkatalog - v1.9.0 GEÄNDERT
+2.2.0 04.08.2023
+Namensmusterkatalog - v1.10.0 GEÄNDERT
+2.3.0 06.03.2024
+Entwicklungsumgebung .NET - Versionenupdates
+GEÄNDERT
+Entwicklungsumgebung Angular - Versionsupdates
+GEÄNDERT
+Entwicklungsumgebung Angular - Anpassung Plugins
+GEÄNDERT
+2.4.0 09.04.2024
+Namensmusterkatalog - v1.12.0 GEÄNDERT
+2.5.0 19.06.2024
+Unit-Testrichtlinie - v1.0.0 NEU
+Codingrichtlinie - v.1.3.0 GEÄNDERT
+ReSharper Regeln - v.1.2.0 GEÄNDERT
+2.6.0 24.07.2024
+Namensmusterkatalog - v1.13.0 GEÄNDERT
+2.7.0 09.09.2024
+Namensmusterkatalog - v1.14.0 GEÄNDERT
+2.8.0 19.09.2024
+Namensmusterkatalog - v1.15.0 GEÄNDERT
+2.8.1 21.10.2024
+Architekturrichtlinie Backend - v1.2.2 GEÄNDERT
+2.9.0 15.11.2024
+Namensmusterkatalog - v1.16.0 GEÄNDERT
+Page 3 of 8
+2.10.0 05.02.2025
+Namensmusterkatalog - v1.17.0 GEÄNDERT
+2.11.0 18.03.2025
+Namensmusterkatalog - v1.18.0 GEÄNDERT
+2.12.0 19.03.2025
+Namensmusterkatalog - v1.19.0 GEÄNDERT
+2.13.0 16.05.2025
+Architekturrichtlinie Backend - v1.3.0 GEÄNDERT
+Architekturrichtlinie Frontend - v1.1.0 GEÄNDERT
+Codeversionierungsrichtlinie - v1.1.0 GEÄNDERT
+Securityrichtlinie - v1.2.0 GEÄNDERT
+2.14.0 16.05.2025
+Namensmusterkatalog - v1.20.0 GEÄNDERT
+2.15.0 10.10.2025
+Namensmusterkatalog - v1.21.0 GEÄNDERT
+2.16.0 29.10.2025
+Namensmusterkatalog - v1.22.0 GEÄNDERT
+2.17.0 26.02.2026
+Namensmusterkatalog - v1.23.0 GEÄNDERT
+Warum brauchen wir ein Entwicklerhandbuch?
+Wir möchten qualitativ hochwertige Software erstellen, die selbst nach Jahren noch in
+gleich bleibender Geschwindigkeit erweiterbar und austauschbar ist, legen wir einen
+großen Fokus auf folgende Aspekte der Softwarequalität
+Änderbarkeit
+Analysierbarkeit / Lesbarkeit
+Modifizierbarkeit / Erweiterbarkeit
+Stabilität
+Prüfbarkeit / Testbarkeit
+Übertragbarkeit
+Anpassbarkeit / Erweiterbarkeit
+Installierbarkeit
+Austauschbarkeit
+Diese Aspekte können mit einer richtigen Softwarearchitektur adressiert und nahezu vollständig erfüllt werden.
+Werden diese Aspekte ignoriert bzw nicht beachtet, so kann dies zu ernsthaft großen Probleme führen, die oftmals in
+umfangreiches Refaktoring oder auch kompletten Neuentwicklungen enden!
+Um sich zügig und wirtschaftlich in fremden Code bzw in eigenem Code zurechtzufinden wird ein Entwicklerhandbuch bzw
+Coding Guidelines benötigt.
+Page 4 of 8
+Codierrichtlinie
+Es ist absolut essenziell, dass sich jeder Entwickler vollständig an die Codierrichtlinie hält.
+Codingrichtlinie - v.1.3.0
+Architekturrichtlinie(n)
+Architekturrichtlinie Backend - v1.3.0
+Architekturrichtlinie Frontend - v1.1.0
+Securityrichtlinie
+Securityrichtlinie - v1.2.0
+Testrichtlinie
+Unit-Testrichtlinie - v1.0.0
+Entwicklungsprozesse
+Durch den Einsatz von standardisierten Entwicklungsprozessen sollen Kundenanforderungen, Normen und gesetzliche
+Anforderungen erfüllt werden und gleichzeitig eine simple und schnelle Handhabung möglich sein.
+Codeversionierungsrichtlinie - v1.1.0
+CI / CD - Richtline - v1.0.0
+Entwicklungsprozess - v1.0.0
+Releaseprozess - v1.0.0
+Supportprozess - v1.0.0
+Basics OOP
+Abstraktion
+Jedes Objekt im System kann als ein abstraktes Modell eines Akteurs betrachtet werden, der Aufträge erledigen, seinen Zustand
+berichten und ändern und mit den anderen Objekten im System kommunizieren kann, ohne offenlegen zu müssen, wie diese
+Fähigkeiten implementiert sind (vgl. abstrakter Datentyp). Solche Abstraktionen sind entweder Klassen (in der klassenbasierten
+Objektorientierung) oder Prototypen (in der prototypbasierten Programmierung).
+Kapselung
+Page 5 of 8
+Als Datenkapselung bezeichnet man in der Programmierung das Verbergen von Implementierungsdetails. Auf die interne
+Datenstruktur kann nicht direkt zugegriffen werden, sondern nur über definierte Schnittstellen. Objekte können den internen
+Zustand anderer Objekte nicht in unerwarteter Weise lesen oder ändern. Ein Objekt hat eine Schnittstelle, die darüber bestimmt,
+auf welche Weise mit dem Objekt interagiert werden kann. Dies verhindert das Umgehen von Invarianten des Programms.
+Polymorphism
+Fähigkeit eines Bezeichners, abhängig von seiner Verwendung unterschiedliche Datentypen anzunehmen. Verschiedene Objekte
+können auf die gleiche Nachricht unterschiedlich reagieren. Wird die Art der Reaktion auf die Nachricht erst zur Laufzeit aufgelöst,
+wird dies auch späte Bindung genannt.
+https://www.youtube.com/watch?v=GUWCi2TG_is&list=PLNw50d7kEWov8IwrtOxJReGJHGg9vvKx2&index=20
+Vererbung
+Vererbung heißt vereinfacht, dass eine abgeleitete Klasse die Methoden und Attribute der Basisklasse ebenfalls besitzt, also „erbt“.
+Somit kann die abgeleitete Klasse auch darauf zugreifen. Neue Arten von Objekten können auf der Basis bereits vorhandener
+Objektdefinitionen festgelegt werden. Es können neue Bestandteile hinzugenommen werden oder vorhandene überlagert werden.
+https://www.youtube.com/watch?v=n2nv47IqtYI&list=PLNw50d7kEWov8IwrtOxJReGJHGg9vvKx2&index=18
+(SOLID-) Prinzipien
+Komposition der Vererbung vorziehen
+Das Ergebnis ist viel Flexibler, wenn Sie beim Aufbau von Systemen Komposition verwenden. Sie ermöglicht Ihnen nicht nur, eine
+Familie von Algorithmen in eigenen Klassensätzen zu kapseln, sondern auch, das Verhalten zur Laufzeit zu ändern, solange das
+Objekt, das Sie in der Komposition einsetzen, die richtige Schnittstelle implementiert.
+Programmieren Sie auf eine Schnittstelle, nicht auf eine Implementierung
+Der deklarierte Typ der Variablen sollte ein Supertyp (Schnittstelle), in der Regel eine abstrakte Klasse oder ein Interface, sein,
+damit die Objekte, die dieser Variablen zugewiesen werden, zu einer beliebigen konkreten Implementierung dieses Supertyps
+(Schnittstelle) gehören können - und das bedeutet, dass die Klasse, die diese Objekte deklariert, die tatsächlichen Objekttypen
+nicht kennen muss!
+Lose Kopplung
+= Lose Kopplung und hohe Kohäsion
+Entwürfe mit locker Bindung ermöglichen es uns, flexible OO-Syteme aufzubauen, die mit Veränderungen klar kommen, weil sie
+die Abhängigkeiten zwischen Objekten minimieren.
+Eine lose Kopplung bedeutet in der Softwarearchitektur, dass Komponenten einer Software nur über wenige Schnittstellen mit
+anderen Komponenten kommunizieren bzw. von anderen Komponenten abhängig sind.
+Lose Kopplung führt dazu, dass Änderungen in einer Komponente nur dann Änderungen in einer anderen Komponente bedingen,
+wenn die Änderungen die Schnittstelle betreffen. Lose Kopplung hat daher einen direkten Einfluss auf die Wartbarkeit einer
+Software.
+Hohe Kohäsion
+= Lose Kopplung und hohe Kohäsion
+Schlechte (schwache) Kohäsion sollte vermieden werden. Sie führt unter anderem dazu, dass gemeinsame Funktionalitäten einer
+Klasse nicht wiederverwendet werden, sondern mehrfach umgesetzt werden. Code-Duplizierung ist somit ein Zeichen schwacher
+Kohäsion.
+Open Close Prinzip (Kapseln Sie das, was variiert)
+You should be able to extend a classes behavior, without modifying it
+Page 6 of 8
+Klassen sollten für Erweiterung offen, aber für Veränderung geschlossen sein.
+Unser Ziel ist es zu ermöglichen, dass Klassen leicht erweitert werden können, um neue Verhalten zu integrieren, ohne
+bestehenden Code zu verändern.
+Was es uns bringt, wenn wir das erreichen?
+Entwürfe, die für Veränderungen offen und flexibel genug sind, um neue Funktionalitäten aufzunehmen und so geänderten
+Anforderungen gerecht zu werden.
+Das Offen / Geschlossen-Prinzip überall anzuwenden ist Verschwendung, unnötig und kann zu komplexem, schwer verständlichem
+Code führen.
+Dependency Inversion Prinzip
+Abhängigkeitsumkehrungsprinzip / IoC - Inversion of Control
+Stützen Sie sich auf Abstraktionen.
+Stützen Sie sich nicht auf konkrete Klassen.
+Das Dependency-Inversion-Prinzip beschäftigt sich mit der Reduktion der Kopplung von Modulen. Es besagt, dass Abhängigkeiten
+immer von konkreteren Modulen niedriger Ebenen zu abstrakten Modulen höherer Ebenen gerichtet sein sollten.
+Gesetz von Demeter - Prinzip der Verschwiegenheit
+Law of Demeter, kurz LoD, =Sprechen Sie nur mit Ihren engsten Freunden.
+Sie besagt im Wesentlichen, dass Objekte nur mit Objekten in ihrer unmittelbaren Umgebung kommunizieren sollen. Dadurch soll
+die Kopplung (das heißt die Anzahl von Abhängigkeiten) in einem Softwaresystem verringert und somit die Wartbarkeit erhöht
+werden
+Single Responsibility Prinzip
+= Single Responsibility Principle
+A class should have one, and only one, reason to change
+Das Single-Responsibility-Prinzip besagt, dass jede Klasse nur eine einzige Verantwortung haben solle. Verantwortung wird hierbei
+als „Grund zur Änderung“ definiert.
+Entwurfsmuster
+Erfinde das Rad nicht neu (siehe auch Entwurfsmuster - von Kopf bis Fuß)
+Der Einsatz von Entwurfsmustern ist gewünscht
+Entwicklungsumgebung .NET
+Page 7 of 8
+Entwicklungsumgebung
+Visual Studio 2022
+Lint
+> ReSharper 2023.3.3
+Sprache und Frameworks
+> C# 14
+> .NET 10
+> ASP.NET Core 10
+OR-Mapper
+Entity Framework Core 8 mit Code First / Code Based Modeling
+Dependency Injection Framework
+Microsoft.Extension.DependencyInjection
+JSON Serializer
+System.Text.Json
+Logging
+Microsoft.Extensions.Logging + Serilog
+Unit Tests
+nUnit
+Moq (Für Mocking)
+Schichten, Werkzeuge und Ebenen
+= welche Schicht wird wie umgesetzt?
+Schicht Werkzeuge (in .NET + Visual Studio)
+Systeme Solution
+Schichten Solutionfolder
+Komponenten Assemblies bzw Class Libraries
+Funktionsklassen Klassen
+Funktionen Methoden
+Entwicklungsumgebung Angular
+siehe https://angular.io/guide/styleguide
+Entwicklungsumgebung
+Visual Studio Code
+Page 8 of 8
+Sprache und Frameworks
+TypeScript: ^5.3.2
+Angular CLI: ^21.1.0
+Node.js: ^20.11.0
+Npm: ^10.2.4
+NX: ^17.3.2
+Themes
+PrimeNG (Mirage)
+Plugins
+Pflicht
+ESLint
+Prettier Code Formatter
+Freiwillig
+Angular Language Service
+Angular Schemantics
+Angular Snippets
+Auto Import
+Auto Rename Tag
+Nx Console
