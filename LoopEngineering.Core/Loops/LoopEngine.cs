@@ -1,6 +1,4 @@
-﻿
-using LoopEngineering.Core.Abstractions;
-using LoopEngineering.Models;
+﻿using LoopEngineering.Core.Abstractions;
 
 namespace LoopEngineering.Core.Loops;
 
@@ -15,11 +13,10 @@ public class LoopEngine
 
     public async Task<LoopResult> RunAsync(string goal, int maxIterations = 5)
     {
-
-        string currentSolution = "";
+        var currentSolution = "";
         List<LoopIteration> history = [];
 
-        for (int iteration = 1; iteration <= maxIterations; iteration++)
+        for (var iteration = 1; iteration <= maxIterations; iteration++)
         {
             var prompt = $"""
                           You are a senior C# software engineer.
@@ -67,7 +64,6 @@ public class LoopEngine
             history.Add(new LoopIteration(iteration, currentSolution, review));
 
 
-
             // CurrentCulture	0	
             // Compare strings using culture-sensitive sort rules and the current culture.
             //
@@ -100,11 +96,10 @@ public class LoopEngine
                                 """;
         }
 
-            return new LoopResult(
-                false,
-                maxIterations,
-                currentSolution,
-                history);
-        
+        return new LoopResult(
+            false,
+            maxIterations,
+            currentSolution,
+            history);
     }
 }

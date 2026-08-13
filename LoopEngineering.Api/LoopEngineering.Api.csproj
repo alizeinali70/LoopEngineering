@@ -8,12 +8,12 @@
 
     <ItemGroup>
         <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.11"/>
-        <PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.3" />
+        <PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.3"/>
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\LoopEngineering.Core\LoopEngineering.Core.csproj" />
-      <ProjectReference Include="..\LoopEngineering.Infrastructure\LoopEngineering.Infrastructure.csproj" />
+        <ProjectReference Include="..\LoopEngineering.Core\LoopEngineering.Core.csproj"/>
+        <ProjectReference Include="..\LoopEngineering.Infrastructure\LoopEngineering.Infrastructure.csproj"/>
     </ItemGroup>
 
 </Project>

@@ -7,10 +7,10 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <Folder Include="Agents\" />
-      <Folder Include="Models\" />
-      <Folder Include="Tools\" />
-      <Folder Include="Verification\" />
+        <Folder Include="Agents\"/>
+        <Folder Include="Models\"/>
+        <Folder Include="Tools\"/>
+        <Folder Include="Verification\"/>
     </ItemGroup>
 
 </Project>

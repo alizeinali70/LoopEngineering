@@ -7,20 +7,20 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <Folder Include="ProcessExecution\" />
+        <Folder Include="ProcessExecution\"/>
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\LoopEngineering.Core\LoopEngineering.Core.csproj" />
+        <ProjectReference Include="..\LoopEngineering.Core\LoopEngineering.Core.csproj"/>
     </ItemGroup>
 
     <ItemGroup>
-      <None Update="FileSystem\Context.txt">
-        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-      </None>
-      <None Update="Data\Context.txt">
-        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-      </None>
+        <None Update="FileSystem\Context.txt">
+            <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </None>
+        <None Update="Data\Context.txt">
+            <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </None>
     </ItemGroup>
 
 </Project>

@@ -5,7 +5,6 @@ using LoopEngineering.Infrastructure.Context;
 using LoopEngineering.Infrastructure.Ollama;
 using LoopEngineering.Models;
 
-
 var contextFile =
     Path.Combine(
         AppContext.BaseDirectory,

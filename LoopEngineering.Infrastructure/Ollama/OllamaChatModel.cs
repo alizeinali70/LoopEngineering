@@ -15,25 +15,25 @@ public class OllamaChatModel : IChatModel
 
     public async Task<string> ChatAsync(string prompt, CancellationToken cancellationToken = default)
     {
-        var request= new OllamaChatRequest
+        var request = new OllamaChatRequest
         {
             Model = "gpt-oss:latest",
             Stream = false,
-            Messages = 
-                [
-                 new OllamaMessage
-                     {
-                         Role = "user",
-                         Content = prompt
-                     }
-                ]
+            Messages =
+            [
+                new OllamaMessage
+                {
+                    Role = "user",
+                    Content = prompt
+                }
+            ]
         };
-        
+
         var response = await _httpClient.PostAsJsonAsync("/api/chat", request, cancellationToken);
-        
+
         response.EnsureSuccessStatusCode();
-        var result = await response.Content.ReadFromJsonAsync<OllamaChatResponse>(cancellationToken: cancellationToken);
-        
+        var result = await response.Content.ReadFromJsonAsync<OllamaChatResponse>(cancellationToken);
+
         return result?.Message?.Content ?? "";
     }
 }

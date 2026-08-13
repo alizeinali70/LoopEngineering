@@ -17,16 +17,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5c139823-9815-4f5e-a854-f2a845383df7" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/LoopEngineering.Core/Abstractions/IContextService.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LoopEngineering.Core/Context/ContextQuestionRequest.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LoopEngineering.Core/Context/ContextQuestionService.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Context/TextFileContextService.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Data/Context.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.LoopEngineering/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.LoopEngineering/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LoopEngineering.Api/LoopEngineering.Api.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Api/LoopEngineering.Api.csproj" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LoopEngineering.Api/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Api/Program.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LoopEngineering.Core/Abstractions/IChatModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Core/Abstractions/IChatModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LoopEngineering.Core/LoopEngineering.Core.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Core/LoopEngineering.Core.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LoopEngineering.Core/Loops/LoopEngine.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Core/Loops/LoopEngine.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LoopEngineering.Infrastructure/LoopEngineering.Infrastructure.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Infrastructure/LoopEngineering.Infrastructure.csproj" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Ollama/OllamaChatModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Ollama/OllamaChatModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Ollama/OllamaChatRequest.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Ollama/OllamaChatRequest.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Ollama/OllamaMessage.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Ollama/OllamaMessage.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -75,61 +74,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.000000000000119" />
-      <entry key="S30" value="1.000102118606907" />
-      <entry key="S60" value="1.0174987976218224" />
-      <entry key="M2" value="1.2299960930090381" />
-      <entry key="M5" value="2.194195619363231" />
-      <entry key="M10" value="4.742994631762031" />
-      <entry key="M15" value="9.398932334381202" />
-      <entry key="M30" value="25.948722846037878" />
-      <entry key="H1" value="54.97291758367992" />
-      <entry key="H2" value="100.73406984252125" />
-      <entry key="H4" value="151.4150810453401" />
-      <entry key="D1" value="225.70185947583303" />
-      <entry key="W1" value="242.96225806567784" />
+      <entry key="MS100" value="1.5852870220601152" />
+      <entry key="MS500" value="3.7420065337193757" />
+      <entry key="S2" value="5.805689243747847" />
+      <entry key="S5" value="6.729158673592388" />
+      <entry key="S10" value="8.89312107720755" />
+      <entry key="S30" value="20.63788917960212" />
+      <entry key="S60" value="29.40156824367631" />
+      <entry key="M2" value="35.786494769366605" />
+      <entry key="M5" value="40.848306669249126" />
+      <entry key="M10" value="44.19639527118816" />
+      <entry key="M15" value="48.090111332657244" />
+      <entry key="M30" value="62.89375063161447" />
+      <entry key="H1" value="91.35830361197166" />
+      <entry key="H2" value="137.64761810432205" />
+      <entry key="H4" value="190.03534236669216" />
+      <entry key="D1" value="268.3520407658948" />
+      <entry key="W1" value="286.7542977323343" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="3.359393722364957E-178" />
-      <entry key="S5" value="1.0244820712767847E-71" />
-      <entry key="S10" value="3.200753147740052E-36" />
-      <entry key="S30" value="1.473728199554031E-12" />
-      <entry key="S60" value="1.2139721278055946E-6" />
-      <entry key="M2" value="0.001102298370841461" />
-      <entry key="M5" value="0.07340326975162481" />
-      <entry key="M10" value="0.45414999276113927" />
-      <entry key="M15" value="0.9948599156625674" />
-      <entry key="M30" value="2.744479320975522" />
-      <entry key="H1" value="8.22518073987271" />
-      <entry key="H2" value="21.80701629645549" />
-      <entry key="H4" value="39.25200740832241" />
-      <entry key="D1" value="66.40889150672315" />
-      <entry key="W1" value="72.86061273481162" />
+      <entry key="S2" value="1.1734199475710952E-289" />
+      <entry key="S5" value="2.677820035868643E-116" />
+      <entry key="S10" value="1.6364046064065683E-58" />
+      <entry key="S30" value="5.46970072391879E-20" />
+      <entry key="S60" value="2.3387392324200333E-10" />
+      <entry key="M2" value="1.529979839662506E-5" />
+      <entry key="M5" value="0.013263862865622419" />
+      <entry key="M10" value="0.19305302902105181" />
+      <entry key="M15" value="0.5624451012757028" />
+      <entry key="M30" value="2.0635693355116325" />
+      <entry key="H1" value="7.132224440550386" />
+      <entry key="H2" value="20.306544343579368" />
+      <entry key="H4" value="37.8775395202029" />
+      <entry key="D1" value="66.01554490611211" />
+      <entry key="W1" value="72.79880411497668" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.6604434266970143E-6" />
-      <entry key="MS500" value="0.06983044612951374" />
-      <entry key="S2" value="0.5140569133280333" />
-      <entry key="S5" value="0.7663099801038916" />
-      <entry key="S10" value="0.8753913296943824" />
-      <entry key="S30" value="0.9567100928296008" />
-      <entry key="S60" value="0.9955477219354318" />
-      <entry key="M2" value="1.2199645903506608" />
-      <entry key="M5" value="2.2629120834316443" />
-      <entry key="M10" value="5.194365576995914" />
-      <entry key="M15" value="10.391452806995648" />
-      <entry key="M30" value="28.69078231099217" />
-      <entry key="H1" value="63.19271131601361" />
-      <entry key="H2" value="122.5323098895429" />
-      <entry key="H4" value="190.65871900623407" />
-      <entry key="D1" value="292.10832470821776" />
-      <entry key="W1" value="315.8224892993271" />
+      <entry key="MS100" value="1.5027587771014108" />
+      <entry key="MS500" value="3.6778319304361036" />
+      <entry key="S2" value="5.781125290831222" />
+      <entry key="S5" value="6.718190255290227" />
+      <entry key="S10" value="8.886418980931625" />
+      <entry key="S30" value="20.6331961323229" />
+      <entry key="S60" value="29.39824853560949" />
+      <entry key="M2" value="35.78433807933361" />
+      <entry key="M5" value="40.859809574727066" />
+      <entry key="M10" value="44.38779005281784" />
+      <entry key="M15" value="48.65091130445752" />
+      <entry key="M30" value="64.9553368871073" />
+      <entry key="H1" value="98.48577447834873" />
+      <entry key="H2" value="157.94594872143364" />
+      <entry key="H4" value="227.90478479935547" />
+      <entry key="D1" value="334.36517031206444" />
+      <entry key="W1" value="359.5527201758431" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -249,7 +248,7 @@
       <updated>1786520117661</updated>
       <workItem from="1786520118741" duration="3644000" />
       <workItem from="1786525275062" duration="9317000" />
-      <workItem from="1786598094624" duration="4057000" />
+      <workItem from="1786598094624" duration="6911000" />
     </task>
     <servers />
   </component>
@@ -258,6 +257,17 @@
   </component>
   <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
   </component>
