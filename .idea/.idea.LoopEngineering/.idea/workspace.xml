@@ -18,14 +18,13 @@
   <component name="ChangeListManager">
     <list default="true" id="5c139823-9815-4f5e-a854-f2a845383df7" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.LoopEngineering/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.LoopEngineering/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LoopEngineering.Api/LoopEngineering.Api.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Api/LoopEngineering.Api.csproj" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LoopEngineering.Api/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Api/Program.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LoopEngineering.Core/LoopEngineering.Core.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Core/LoopEngineering.Core.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LoopEngineering.Core/Loops/LoopEngine.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Core/Loops/LoopEngine.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LoopEngineering.Infrastructure/LoopEngineering.Infrastructure.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Infrastructure/LoopEngineering.Infrastructure.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LoopEngineering.Core/Models/AskRequest.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Core/Models/AskRequest.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Ollama/OllamaChatModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Ollama/OllamaChatModel.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Ollama/OllamaChatRequest.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Ollama/OllamaChatRequest.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Ollama/OllamaChatResponse.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Ollama/OllamaChatResponse.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Ollama/OllamaMessage.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LoopEngineering.Infrastructure/Ollama/OllamaMessage.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LoopEngineering.Tests/Class1.cs" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,7 +35,7 @@
     <option name="firstShow" value="false" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="11" />
+    <option name="cachedIndexableFilesCount" value="15" />
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -54,15 +53,9 @@
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="file://$PROJECT_DIR$/LoopEngineering.Core/Abstractions/IContextProvider.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LoopEngineering.Core/Abstractions/IContextService.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/LoopEngineering.Core/Agents/ContextAwareAgent.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/LoopEngineering.Core/Context/ContextBuilder.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/LoopEngineering.Core/Context/ContextItem.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LoopEngineering.Core/Context/ContextQuestionRequest.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LoopEngineering.Core/Context/ContextQuestionService.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/LoopEngineering.Core/Context/ContextRequest.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/LoopEngineering.Infrastructure/Context/FileContextProvider.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LoopEngineering.Infrastructure/Context/TextFileContextService.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LoopEngineering.Tests/Class1.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/d7e2ce30531b7a2d56142411c5e51c3d516aafcb44e7628167b959660a65c/ServiceProvider.cs" root0="FORCE_HIGHLIGHTING" />
@@ -74,61 +67,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.5852870220601152" />
-      <entry key="MS500" value="3.7420065337193757" />
-      <entry key="S2" value="5.805689243747847" />
-      <entry key="S5" value="6.729158673592388" />
-      <entry key="S10" value="8.89312107720755" />
-      <entry key="S30" value="20.63788917960212" />
-      <entry key="S60" value="29.40156824367631" />
-      <entry key="M2" value="35.786494769366605" />
-      <entry key="M5" value="40.848306669249126" />
-      <entry key="M10" value="44.19639527118816" />
-      <entry key="M15" value="48.090111332657244" />
-      <entry key="M30" value="62.89375063161447" />
-      <entry key="H1" value="91.35830361197166" />
-      <entry key="H2" value="137.64761810432205" />
-      <entry key="H4" value="190.03534236669216" />
-      <entry key="D1" value="268.3520407658948" />
-      <entry key="W1" value="286.7542977323343" />
+      <entry key="MS100" value="1.005229796056942" />
+      <entry key="MS500" value="1.4536707679493956" />
+      <entry key="S2" value="2.6916756729328233" />
+      <entry key="S5" value="3.363607397849999" />
+      <entry key="S10" value="3.658726005172594" />
+      <entry key="S30" value="3.880639054815949" />
+      <entry key="S60" value="3.939587109868528" />
+      <entry key="M2" value="3.9696079510882223" />
+      <entry key="M5" value="3.987798311430231" />
+      <entry key="M10" value="3.993891702563754" />
+      <entry key="M15" value="3.995979829058918" />
+      <entry key="M30" value="4.064443007581461" />
+      <entry key="H1" value="6.969226626714023" />
+      <entry key="H2" value="28.818867474879983" />
+      <entry key="H4" value="84.69452965382433" />
+      <entry key="D1" value="236.65193615766825" />
+      <entry key="W1" value="284.96553338738937" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.1734199475710952E-289" />
-      <entry key="S5" value="2.677820035868643E-116" />
-      <entry key="S10" value="1.6364046064065683E-58" />
-      <entry key="S30" value="5.46970072391879E-20" />
-      <entry key="S60" value="2.3387392324200333E-10" />
-      <entry key="M2" value="1.529979839662506E-5" />
-      <entry key="M5" value="0.013263862865622419" />
-      <entry key="M10" value="0.19305302902105181" />
-      <entry key="M15" value="0.5624451012757028" />
-      <entry key="M30" value="2.0635693355116325" />
-      <entry key="H1" value="7.132224440550386" />
-      <entry key="H2" value="20.306544343579368" />
-      <entry key="H4" value="37.8775395202029" />
-      <entry key="D1" value="66.01554490611211" />
-      <entry key="W1" value="72.79880411497668" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="1.525056600786715E-198" />
+      <entry key="S60" value="1.2349318737337005E-99" />
+      <entry key="M2" value="3.51573641814572E-50" />
+      <entry key="M5" value="1.8501300747618936E-20" />
+      <entry key="M10" value="2.2800414379520115E-10" />
+      <entry key="M15" value="6.284309298554286E-7" />
+      <entry key="M30" value="0.0021812616924104977" />
+      <entry key="H1" value="0.23188323716840553" />
+      <entry key="H2" value="3.6614929350927974" />
+      <entry key="H4" value="16.083954961843318" />
+      <entry key="D1" value="57.233204185138916" />
+      <entry key="W1" value="71.32920214822624" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.5027587771014108" />
-      <entry key="MS500" value="3.6778319304361036" />
-      <entry key="S2" value="5.781125290831222" />
-      <entry key="S5" value="6.718190255290227" />
-      <entry key="S10" value="8.886418980931625" />
-      <entry key="S30" value="20.6331961323229" />
-      <entry key="S60" value="29.39824853560949" />
-      <entry key="M2" value="35.78433807933361" />
-      <entry key="M5" value="40.859809574727066" />
-      <entry key="M10" value="44.38779005281784" />
-      <entry key="M15" value="48.65091130445752" />
-      <entry key="M30" value="64.9553368871073" />
-      <entry key="H1" value="98.48577447834873" />
-      <entry key="H2" value="157.94594872143364" />
-      <entry key="H4" value="227.90478479935547" />
-      <entry key="D1" value="334.36517031206444" />
-      <entry key="W1" value="359.5527201758431" />
+      <entry key="MS100" value="0.9710230688023214" />
+      <entry key="MS500" value="1.4439366644443605" />
+      <entry key="S2" value="2.6868277781561525" />
+      <entry key="S5" value="3.361103801641599" />
+      <entry key="S10" value="3.6573481140450386" />
+      <entry key="S30" value="3.880147933292686" />
+      <entry key="S60" value="3.9393373080934833" />
+      <entry key="M2" value="3.969481969199006" />
+      <entry key="M5" value="3.987747656533494" />
+      <entry key="M10" value="3.9938663314243072" />
+      <entry key="M15" value="3.9959635316318116" />
+      <entry key="M30" value="4.066613706189776" />
+      <entry key="H1" value="7.200951080766501" />
+      <entry key="H2" value="32.4788772672506" />
+      <entry key="H4" value="100.7750452872049" />
+      <entry key="D1" value="293.8830461324165" />
+      <entry key="W1" value="356.29436154380164" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -146,33 +139,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    ".NET Launch Settings Profile.LoopEngineering.Api: https.executor": "Debug",
-    ".NET Launch Settings Profile.LoopEngineering: http.executor": "Run",
-    ".NET Launch Settings Profile.LoopEngineering: https.executor": "Run",
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cidr.known.project.marker": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.lookFeel",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;.NET Launch Settings Profile.LoopEngineering.Api: https.executor&quot;: &quot;Debug&quot;,
+    &quot;.NET Launch Settings Profile.LoopEngineering: http.executor&quot;: &quot;Run&quot;,
+    &quot;.NET Launch Settings Profile.LoopEngineering: https.executor&quot;: &quot;Run&quot;,
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected=".NET Launch Settings Profile.LoopEngineering.Api: https">
     <configuration name="LoopEngineering: http" type="LaunchSettings" factoryName=".NET Launch Settings Profile">
       <option name="LAUNCH_PROFILE_PROJECT_FILE_PATH" value="$PROJECT_DIR$/LoopEngineering.csproj" />
@@ -248,8 +241,18 @@
       <updated>1786520117661</updated>
       <workItem from="1786520118741" duration="3644000" />
       <workItem from="1786525275062" duration="9317000" />
-      <workItem from="1786598094624" duration="6911000" />
+      <workItem from="1786598094624" duration="7011000" />
+      <workItem from="1786624022362" duration="1753000" />
     </task>
+    <task id="LOCAL-00001" summary="Add AI Document">
+      <option name="closed" value="true" />
+      <created>1786620236271</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1786620236271</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -270,6 +273,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+    <MESSAGE value="Add AI Document" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add AI Document" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

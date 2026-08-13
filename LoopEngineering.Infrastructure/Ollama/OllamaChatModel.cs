@@ -1,6 +1,5 @@
 ﻿using System.Net.Http.Json;
 using LoopEngineering.Core.Abstractions;
-using LoopEngineering.Models;
 
 namespace LoopEngineering.Infrastructure.Ollama;
 

@@ -1,9 +1,9 @@
 using LoopEngineering.Core.Abstractions;
 using LoopEngineering.Core.Context;
 using LoopEngineering.Core.Loops;
+using LoopEngineering.Core.Models;
 using LoopEngineering.Infrastructure.Context;
 using LoopEngineering.Infrastructure.Ollama;
-using LoopEngineering.Models;
 
 var contextFile =
     Path.Combine(

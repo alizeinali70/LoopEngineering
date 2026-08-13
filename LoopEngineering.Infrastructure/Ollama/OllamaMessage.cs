@@ -1,6 +1,6 @@
 ﻿using System.Text.Json.Serialization;
 
-namespace LoopEngineering.Models;
+namespace LoopEngineering.Infrastructure.Ollama;
 
 public class OllamaMessage
 {
